@@ -1,0 +1,2 @@
+AC-10 Chromium 1280px: compare, filter, two errors, repair, width and editor link passed.
+AC-10 Chromium 360px: compare, filter, two errors, repair, width and editor link passed.

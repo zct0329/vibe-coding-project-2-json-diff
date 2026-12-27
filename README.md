@@ -26,6 +26,14 @@
 
 <!-- ABOUT THE PROJECT -->
 
+## Project 2 · JSON Diff
+
+深蓝学院 Vibe Coding 第二次作业。基于上游 JSON Crack v5.0.0 实现 JSON 差异对比。
+
+- [Brief](docs/specs/BRIEF.md) · [Spec](docs/specs/SPEC.md) · [Acceptance](docs/specs/ACCEPTANCE.md) · [Plan](docs/specs/PLAN.md) · [Tasks](docs/specs/TASKS.md)
+- [工作记录](docs/WORK-LOG.md) · [验收证据](docs/evidence/README.md)
+- 使用 Node.js 24 和 pnpm 10.20.0。安装后运行 `pnpm dev:www`，打开 <http://localhost:3000/diff>。点击 **Compare** 对比预填示例。
+
 ## About the Project
 
 <img width="100%" alt="booking-screen" src="./apps/www/public/assets/editor.webp">
